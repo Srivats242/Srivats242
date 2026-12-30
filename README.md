@@ -25,7 +25,7 @@ Hi, I'm Srivats, a senior studying **Computer Science** with a minor in **Inform
 
 ### 📄 AI Document Q&A Assistant
 
-Developing a PDF document-processing application that extracts text, generates vector embeddings, and retrieves relevant passages using semantic search. Implemented a FastAPI backend, ChromaDB vector storage, automated unit tests, and GitHub Actions CI.
+Developed a PDF document-processing application that extracts text, generates vector embeddings, and retrieves relevant passages using semantic search. Implemented a FastAPI backend, ChromaDB vector storage, automated unit tests, and GitHub Actions CI.
 
 **Tech Stack:** Python, FastAPI, PyMuPDF, Sentence Transformers, ChromaDB
 
@@ -33,7 +33,7 @@ Developing a PDF document-processing application that extracts text, generates v
 
 ### 🎨 Automated Manga Page Compositor
 
-Building an interactive manga page editor that allows users to create customizable panels, position and resize images, add speech bubbles, and export completed pages as PNG files.
+Built an interactive manga page editor that allows users to create customizable panels, position and resize images, add speech bubbles, and export completed pages as PNG files.
 
 **Tech Stack:** Next.js, React, TypeScript, Tailwind CSS
 
