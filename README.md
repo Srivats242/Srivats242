@@ -2,15 +2,15 @@
 
 Hi, I'm Srivats, a senior studying **Computer Science** with a minor in **Information Science** at the University of Pittsburgh, graduating in May 2027.
 
-💻 I'm passionate about **software engineering, artificial intelligence, and data engineering**. I enjoy building full-stack applications, working with data, and developing software that solves real-world problems.
+I'm passionate about **software engineering, artificial intelligence, and data engineering**. I enjoy building full-stack applications, working with data, and developing software that solves real-world problems.
 
-🚀 I'm currently developing an **AI Document Q&A Assistant** using Python, FastAPI, GroqCloud, Sentence Transformers, and ChromaDB. The application uses **Retrieval-Augmented Generation (RAG)** to process PDF documents, retrieve relevant information through semantic search, and generate document-grounded answers with source references.
+I'm currently developing an **AI Document Q&A Assistant** using Python, FastAPI, GroqCloud, Sentence Transformers, and ChromaDB. The application uses **Retrieval-Augmented Generation (RAG)** to process PDF documents, retrieve relevant information through semantic search, and generate document-grounded answers with source references.
 
-🛠️ I've gained hands-on software engineering experience at U.S. Steel and TriState Capital Bank, along with undergraduate research experience involving Python automation and OCR-based document processing.
+I've gained hands-on software engineering experience at U.S. Steel and TriState Capital Bank, along with undergraduate research experience involving Python automation and OCR-based document processing.
 
-🌱 I'm continuously expanding my knowledge of backend development, generative AI, agentic AI, machine learning, data engineering, and modern web technologies.
+I'm continuously expanding my knowledge of backend development, generative AI, agentic AI, machine learning, data engineering, and modern web technologies.
 
-🤝 I'm always interested in collaborating on innovative projects, exploring new technologies, and connecting with other developers!
+I'm always interested in collaborating on innovative projects, exploring new technologies, and connecting with other developers!
 
 ## 💻 Technical Skills
 
