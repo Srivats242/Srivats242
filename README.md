@@ -11,14 +11,14 @@ I’ve worked on enterprise software at **U.S. Steel** and **TriState Capital Ba
 
 ## Featured projects
 
-Open a project name for the code and technical walkthrough. Try the five interactive demos without an account or view the retail dashboard snapshot.
+Open a project name for the code and technical walkthrough. Try all six demos without an account.
 
 | Project | What to look for | Try it |
 | --- | --- | --- |
 | **[AI Document Q&A Assistant](https://github.com/Srivats242/AI-Document-QA-Assistant)** | Ask “How much does color printing cost?” and check page 2 of the library guide. Upload a scanned PDF to try text recognition. | [Ask a question](https://srivats242.github.io/AI-Document-QA-Assistant/) |
 | **[Automated Manga Page Compositor](https://github.com/Srivats242/Automated-Manga-Page-Compositor)** | Choose a layout, move a speech bubble and export a PNG. The multi-page editor uses Next.js, React and TypeScript. | [Open editor](https://srivats242.github.io/Automated-Manga-Page-Compositor/) · [Watch GIF](https://github.com/Srivats242/Automated-Manga-Page-Compositor/blob/main/docs/screenshots/drag.gif) |
 | **[QuakeLedger](https://github.com/Srivats242/QuakeLedger)** | Filter a week of USGS earthquakes by magnitude. The Python pipeline updates revised events in PostgreSQL and shows each load in Streamlit. | [Live map](https://quakeledger.onrender.com/) · [Backup](https://srivats242.github.io/QuakeLedger/) |
-| **[Retail Data Pipeline & Data Warehouse](https://github.com/Srivats242/Retail-Data-Pipeline-Data-Warehouse-Project)** | The replay test sends 100 sales through Kafka twice. MySQL keeps **100 sales totaling $21,504.52**, with the duplicate deliveries recorded separately. | [Dashboard snapshot](https://github.com/Srivats242/Retail-Data-Pipeline-Data-Warehouse-Project/blob/main/reports/dashboard.png) |
+| **[Retail Data Pipeline & Data Warehouse](https://github.com/Srivats242/Retail-Data-Pipeline-Data-Warehouse-Project)** | The replay test sends 100 sales through Kafka twice. MySQL keeps **100 sales totaling $21,504.52**, with the duplicate deliveries recorded separately. | [Replay sales](https://srivats242.github.io/Retail-Data-Pipeline-Data-Warehouse-Project/) · [Snapshot](https://github.com/Srivats242/Retail-Data-Pipeline-Data-Warehouse-Project/blob/main/reports/dashboard.png) |
 | **[LaunchBoard](https://github.com/Srivats242/LaunchBoard)** | Move a guest task to Done. See how React, FastAPI and SQLite keep signed-in users’ workspaces separate. | [Live board](https://launchboard-2wk7.onrender.com/) · [Guest backup](https://srivats242.github.io/LaunchBoard/) |
 | **[InkScope](https://github.com/Srivats242/InkScope)** | Draw a digit and inspect its five closest matches. The classifier recognized **354 of 360** test images in a comparison of three models. | [Draw a digit](https://inkscope-o1ah.onrender.com/) · [Backup](https://srivats242.github.io/InkScope/) |
 
@@ -63,10 +63,10 @@ These ten tools open with editable examples. Change a value, choose **Analyze**,
 ## Research and team projects
 
 **[Rec Center Health Tracker](https://github.com/Srivats242/Rec-Center-Health-Tracker-Project)** · Pitt team project<br>
-I built the Express gateway, goal submission, validation and centralized error handling. My fork includes integration tests, [API documentation](https://github.com/Srivats242/Rec-Center-Health-Tracker-Project/blob/main/docs/api-errors.md) and a [dashboard screenshot](https://github.com/Srivats242/Rec-Center-Health-Tracker-Project/blob/main/docs/screenshots/dashboard.png).
+[Log a fictional workout](https://srivats242.github.io/Rec-Center-Health-Tracker-Project/) in the tab-only guest demo. I built the Express gateway, goal submission, validation and centralized error handling. My fork includes integration tests, [API documentation](https://github.com/Srivats242/Rec-Center-Health-Tracker-Project/blob/main/docs/api-errors.md) and a [dashboard screenshot](https://github.com/Srivats242/Rec-Center-Health-Tracker-Project/blob/main/docs/screenshots/dashboard.png).
 
 **[Obesity Rate Prediction](https://github.com/Srivats242/Obesity-Rate-Prediction-Project)** · Machine learning study<br>
-I compared regression models across 167 countries. The random forest’s predictions for 2020–2022 differed from observed rates by **2.72 percentage points** on average in absolute terms. [Compare predictions with actual rates](https://github.com/Srivats242/Obesity-Rate-Prediction-Project/blob/main/holdout.png).
+I compared regression models across 167 countries. The random forest’s predictions for 2020–2022 differed from observed rates by **2.72 percentage points** on average in absolute terms. [Explore model predictions](https://srivats242.github.io/Obesity-Rate-Prediction-Project/) · [View the original plot](https://github.com/Srivats242/Obesity-Rate-Prediction-Project/blob/main/holdout.png).
 
 **[Voices United](https://github.com/nischal-kharel/Advocacy)** · SteelHacks XII<br>
 Our team built a Flask and MySQL prototype for finding Pittsburgh protests and coordinating boycotts. I built the interactive map, home navigation and profile page. [Preview the frontend](https://graceful-sunflower-a20bda.netlify.app/). Features that depend on the hackathon server may be unavailable.
